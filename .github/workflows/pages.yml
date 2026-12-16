@@ -33,7 +33,7 @@ jobs:
           from pathlib import Path
           p = Path('_site/index.html')
           base = os.environ['BASE_URL'].rstrip('/')
-          s = p.read_text().replace('content="assets/discord-preview.jpg"', f'content="{base}/assets/discord-preview.jpg"')
+          s = p.read_text().replace('content="assets/banner.webp"', f'content="{base}/assets/banner.webp"')
           p.write_text(s)
           PYCODE
       - uses: actions/upload-pages-artifact@v3
