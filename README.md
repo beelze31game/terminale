@@ -1,14 +1,21 @@
-# terminale# 📚 Emploi du temps – Terminale T014
+# am i free?
 
-| Horaires | Lundi | Mardi | Mercredi | Jeudi | Vendredi |
-|----------|-------|-------|----------|-------|----------|
-| 08h-09h | Maths expertes | — | Histoire-géo | Physique-chimie | Maths |
-| 09h-10h | Maths expertes | Ens. scientifique | — | Physique-chimie | Maths |
-| 10h-11h | Maths | Histoire-géo | EPS | Philosophie | Physique-chimie |
-| 11h-12h | Maths | Histoire-géo | EPS | Philosophie | Physique-chimie |
-| 12h-13h | — | — | EMC (Q1) | — | — |
-| 13h-14h | Espagnol | Anglais | — | — | Maths expertes |
-| 14h-15h | — | Physique-chimie | — | Maths | — |
-| 15h-16h | Espagnol | Physique-chimie | — | Maths | Ens. scientifique |
-| 16h-17h | — | Philosophie | — | — | — |
-| 17h-18h | — | Philosophie | — | — | Anglais |
+Emploi du temps – Terminale T014.
+
+Site statique, sans dépendance. Les horaires sont simplifiés par heure. Le statut utilise l’heure de Paris et ne tient pas compte des vacances, absences ou modifications. EMC uniquement en Q1.
+
+## GitHub Pages
+
+1. Décompresser le ZIP à la racine d’un dépôt GitHub.
+2. Ouvrir Settings → Pages.
+3. Choisir Deploy from a branch, main, / (root), puis Save.
+4. Ouvrir l’adresse publiée par GitHub.
+
+Le fichier index.html fonctionne également en local.
+
+## Luna
+Assistante locale à règles, sans API. Lecture vocale via Web Speech API ; les voix dépendent du navigateur et du système. Horaires arrondis, vacances non prises en compte, EMC conditionnel Q1.
+
+
+## Visuel
+Bannière cartoon intégrée : `assets/banner.webp`.
