@@ -19,3 +19,6 @@ Assistante locale à règles, sans API. Lecture vocale via Web Speech API ; les 
 
 ## Visuel
 Bannière cartoon intégrée : `assets/banner.webp`.
+
+## Aperçu Discord
+Dans Settings → Pages, choisir GitHub Actions comme source. Le workflow inclus génère automatiquement une URL absolue pour la bannière Open Graph. Si tu préfères Deploy from a branch, remplace `assets/discord-preview.jpg` dans la balise `og:image` par son URL publique complète. Discord peut conserver un ancien aperçu en cache.
